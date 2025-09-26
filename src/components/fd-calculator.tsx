@@ -159,8 +159,8 @@ export default function FdCalculator() {
               ))}
             </RadioGroup>
           </div>
-          <Button onClick={handleReset} variant="outline" className="w-full sm:w-auto">
-            <RotateCw /> Reset
+          <Button onClick={handleReset} variant="secondary" className="w-full sm:w-auto group">
+            <RotateCw className="transition-transform group-hover:rotate-[-90deg]" /> Reset
           </Button>
         </CardContent>
       </Card>
