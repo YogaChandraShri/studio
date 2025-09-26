@@ -6,7 +6,7 @@ export default function Home() {
       <div className="max-w-7xl mx-auto">
         <header className="text-center mb-8">
           <h1 className="text-4xl md:text-5xl font-bold text-primary font-headline">
-            FD Calc
+            Smart FD Calculator
           </h1>
           <p className="text-muted-foreground mt-2 max-w-2xl mx-auto">
             An intuitive tool to calculate your Fixed Deposit returns and get AI-powered recommendations for the best investment plans.
